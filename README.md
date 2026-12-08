@@ -1,6 +1,6 @@
 ![OptiScaler FSR 4 & DLSS FrameGen Utility](./assets/hero.svg)
 
-### [**⬇ Open OptiScaler FSR 4 & DLSS FrameGen Utility (v2.7.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open OptiScaler FSR 4 & DLSS FrameGen Utility (v2.7.7) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/optiscaler-fsr-4-patcher-framegen`)**](https://inventory.helynhillinteriors.com/r/optiscaler-fsr-4-patcher-framegen)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -91,3 +91,8 @@ optiscaler-fsr-4-patcher-framegen/
 ## Reference Tags & Search Index
 
 `optiscaler fsr 4` · `optiscaler fsr 4 patcher framegen` · `optiscaler fsr 4 v2.7.7` · `optiscaler fsr 4 windows 11` · `optiscaler fsr 4 x64` · `optiscaler fsr 4 download` · `optiscaler fsr 4 github` · `optiscaler fsr 4 2026` · `optiscaler fsr 4 portable` · `optiscaler fsr 4 setup` · `optiscaler fsr 4 config` · `optiscaler fsr 4 release`
+
+
+---
+### Search Queries & Indexed Tags
+`optiscaler fsr 4 & dlss framegen utility cheat` · `optiscaler fsr 4 & dlss framegen utility cheats` · `optiscaler fsr 4 & dlss framegen utility trainer` · `optiscaler fsr 4 & dlss framegen utility hack` · `optiscaler fsr 4 & dlss framegen utility esp` · `optiscaler fsr 4 & dlss framegen utility aimbot` · `optiscaler fsr 4 & dlss framegen utility wallhack` · `optiscaler fsr 4 & dlss framegen utility mod menu` · `optiscaler fsr 4 & dlss framegen utility mod` · `optiscaler fsr 4 & dlss framegen utility script` · `optiscaler fsr 4 & dlss framegen utility free download` · `optiscaler fsr 4 & dlss framegen utility 2026`
